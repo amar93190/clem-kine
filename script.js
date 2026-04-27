@@ -1,6 +1,6 @@
 const questions = [
   {
-    text: "Est-ce que tu peux plier tes doigts en arriere facilement, plus que la plupart des gens ?",
+    text: "Est-ce que tu peux plier tes doigts en arrière facilement, plus que la plupart des gens ?",
     answers: [
       { label: "Oui", value: "yes" },
       { label: "Non", value: "no" },
@@ -8,7 +8,7 @@ const questions = [
     ],
   },
   {
-    text: "Est-ce que tu te fais souvent des entorses, aux chevilles ou aux poignets par exemple, meme sans vraiment tomber ?",
+    text: "Est-ce que tu te fais souvent des entorses, aux chevilles ou aux poignets par exemple, même sans vraiment tomber ?",
     answers: [
       { label: "Oui", value: "yes" },
       { label: "Non", value: "no" },
@@ -16,7 +16,7 @@ const questions = [
     ],
   },
   {
-    text: "Est-ce que tu ressens des douleurs dans les articulations, comme les genoux, les hanches ou les epaules, au quotidien ?",
+    text: "Est-ce que tu ressens des douleurs dans les articulations, comme les genoux, les hanches ou les épaules, au quotidien ?",
     answers: [
       { label: "Oui", value: "yes" },
       { label: "Non", value: "no" },
@@ -24,7 +24,7 @@ const questions = [
     ],
   },
   {
-    text: "Est-ce que tu te sens souvent tres fatigue(e), meme apres une bonne nuit de sommeil ?",
+    text: "Est-ce que tu te sens souvent très fatigué(e), même après une bonne nuit de sommeil ?",
     answers: [
       { label: "Oui", value: "yes" },
       { label: "Non", value: "no" },
@@ -32,23 +32,23 @@ const questions = [
     ],
   },
   {
-    text: "Est-ce que tu as deja eu l'impression qu'une articulation se deboite ou lache pendant un mouvement ?",
+    text: "Est-ce que tu as déjà eu l'impression qu'une articulation se déboîte ou lâche pendant un mouvement ?",
     answers: [
       { label: "Oui", value: "yes" },
       { label: "Non", value: "no" },
-      { label: "Je ne suis pas sur(e)", value: "unknown" },
+      { label: "Je ne suis pas sûr(e)", value: "unknown" },
     ],
   },
   {
-    text: "Est-ce que ta peau est tres souple ou elastique comparee a celle de tes amis ?",
+    text: "Est-ce que ta peau est très souple ou élastique comparée à celle de tes amis ?",
     answers: [
       { label: "Oui", value: "yes" },
       { label: "Non", value: "no" },
-      { label: "Je n'ai jamais remarque", value: "unknown" },
+      { label: "Je n'ai jamais remarqué", value: "unknown" },
     ],
   },
   {
-    text: "Est-ce que tu evites certains sports ou certaines activites parce que tu as peur de te blesser ou d'avoir mal ?",
+    text: "Est-ce que tu évites certains sports ou certaines activités parce que tu as peur de te blesser ou d'avoir mal ?",
     answers: [
       { label: "Oui", value: "yes" },
       { label: "Non", value: "no" },
@@ -56,7 +56,7 @@ const questions = [
     ],
   },
   {
-    text: "Est-ce que quelqu'un dans ta famille a les memes douleurs ou la meme souplesse extreme que toi ?",
+    text: "Est-ce que quelqu'un dans ta famille a les mêmes douleurs ou la même souplesse extrême que toi ?",
     answers: [
       { label: "Oui", value: "yes" },
       { label: "Non", value: "no" },
@@ -64,15 +64,15 @@ const questions = [
     ],
   },
   {
-    text: "Est-ce que tu as deja consulte un medecin pour des douleurs articulaires et qu'on t'a dit que tout etait normal ?",
+    text: "Est-ce que tu as déjà consulté un médecin pour des douleurs articulaires et qu'on t'a dit que tout était normal ?",
     answers: [
       { label: "Oui", value: "yes" },
       { label: "Non", value: "no" },
-      { label: "Je n'ai jamais consulte pour ca", value: "unknown" },
+      { label: "Je n'ai jamais consulté pour ça", value: "unknown" },
     ],
   },
   {
-    text: "Est-ce que ces symptomes impactent ta vie scolaire ou sociale, par exemple cours rates ou sorties evitees ?",
+    text: "Est-ce que ces symptômes impactent ta vie scolaire ou sociale, par exemple cours ratés ou sorties évitées ?",
     answers: [
       { label: "Oui", value: "yes" },
       { label: "Non", value: "no" },
@@ -158,7 +158,7 @@ function showQuestion(index) {
 
   prevQuestion.disabled = currentQuestion === 0;
   nextQuestion.textContent =
-    currentQuestion === questions.length - 1 ? "Voir mon resultat" : "Suivant";
+    currentQuestion === questions.length - 1 ? "Voir mon résultat" : "Suivant";
 
   const slide = document.querySelector(".question-slide");
   slide.classList.remove("is-changing");
@@ -188,19 +188,19 @@ function showResult() {
 
   if (yes >= 6) {
     result.classList.add("warning");
-    resultTitle.textContent = "Plusieurs signes peuvent faire penser a une hypermobilite symptomatique.";
+    resultTitle.textContent = "Plusieurs signes peuvent faire penser à une hypermobilité symptomatique.";
     resultText.textContent =
-      "Tu as repondu oui a beaucoup de questions. Cela ne veut pas dire que tu as forcement un hEDS, mais ce serait pertinent d'en parler a un medecin ou a un professionnel de sante. Tu peux lire la suite du site pour mieux comprendre la pathologie et l'orientation possible.";
+      "Tu as répondu oui à beaucoup de questions. Cela ne veut pas dire que tu as forcément un hEDS, mais ce serait pertinent d'en parler à un médecin ou à un professionnel de santé. Tu peux lire la suite du site pour mieux comprendre la pathologie et l'orientation possible.";
   } else if (yes >= 3 || uncertain >= 4) {
     result.classList.add("neutral");
-    resultTitle.textContent = "Certaines reponses meritent d'etre observees.";
+    resultTitle.textContent = "Certaines réponses méritent d'être observées.";
     resultText.textContent =
-      "Tes reponses montrent quelques signes ou plusieurs incertitudes. Le mieux est de te renseigner, de noter tes symptomes, puis d'en parler si les douleurs, la fatigue ou l'instabilite te genent dans la vie quotidienne.";
+      "Tes réponses montrent quelques signes ou plusieurs incertitudes. Le mieux est de te renseigner, de noter tes symptômes, puis d'en parler si les douleurs, la fatigue ou l'instabilité te gênent dans la vie quotidienne.";
   } else {
     result.classList.add("low");
-    resultTitle.textContent = "Tes reponses correspondent peu aux signes decrits.";
+    resultTitle.textContent = "Tes réponses correspondent peu aux signes décrits.";
     resultText.textContent =
-      "D'apres ce questionnaire, tu sembles peu concerne(e) par les signes presentes ici. Si tu as quand meme des douleurs ou des inquietudes, un professionnel de sante reste la bonne personne pour t'aider.";
+      "D'après ce questionnaire, tu sembles peu concerné(e) par les signes présentés ici. Si tu as quand même des douleurs ou des inquiétudes, un professionnel de santé reste la bonne personne pour t'aider.";
   }
 }
 
